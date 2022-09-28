@@ -1,4 +1,4 @@
-![Login Portal](readme-images/Login.png)
+[[/readme-images/Login.png|Login Portal]]
 
 Access to all parts of the application requires authentication first.
 
