@@ -12,5 +12,6 @@ The following are articles and talks surrounding the use of `enter_the_matrix` a
 
 ## Articles
 
+- [Black Lantern Security Blog: Introducing the ETM API: Enhanced Capabilities for Black Lantern Security's enter_the_matrix Tool](https://blog.blacklanternsecurity.com/p/introducing-the-etm-api-enhanced)
 - [Black Lantern Security Blog: Threat Matrices](https://blog.blacklanternsecurity.com/p/threat-matrices?r=tx1l9&s=w&utm_campaign=post&utm_medium=web)
 - [Black Lantern Security Blog: Enter The Matrix](https://blog.blacklanternsecurity.com/p/enter-the-matrix?r=tx1l9&s=w&utm_campaign=post&utm_medium=web)
